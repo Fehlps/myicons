@@ -1,0 +1,28 @@
+{
+  "name": "myicons-react",
+  "version": "0.1.0",
+  "description": "MyIcons - React components",
+  "keywords": ["icons", "react", "svg"],
+  "license": "ISC",
+  "main": "./dist/myicons-react.js",
+  "module": "./dist/myicons-react.esm.js",
+  "types": "./dist/myicons-react.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/myicons-react.esm.js",
+      "require": "./dist/myicons-react.js",
+      "types": "./dist/myicons-react.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "peerDependencies": {
+    "react": ">=16.x"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "build": "tsc"
+  }
+}

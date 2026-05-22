@@ -1,0 +1,26 @@
+{
+  "name": "myicons",
+  "version": "0.1.0",
+  "description": "A beautiful & consistent icon library",
+  "keywords": ["icons", "svg", "react", "vue"],
+  "homepage": "https://github.com/Fehlps/myicons",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fehlps/myicons.git"
+  },
+  "license": "ISC",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm --filter \"./packages/*\" run build",
+    "icons:build": "node scripts/build-icons.mjs",
+    "icons:optimize": "node scripts/optimize-svgs.mjs",
+    "lint": "eslint .",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "vitest": "^1.6.0"
+  }
+}
